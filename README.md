@@ -121,37 +121,44 @@ flowchart TD
 The following screenshots demonstrate the implementation and successful testing of the project.
 
 ### 1. AWS EC2 Infrastructure
-![AWS EC2 Instances](screenshots/01-aws-ec2-instances.png)
+![Screenshot Example](Screenshots/Screenshot%20(16178).png)
 
 *Shows the five EC2 instances and their assigned roles.*
 
 ### 2. Terraform Infrastructure Management
-![Terraform Plan](screenshots/02-terraform-plan.png)
+![Screenshot Example](Screenshots/Screenshot%20(16168).png)
 
 *Shows Terraform successfully importing and verifying the existing infrastructure with no pending changes.*
 
 ### 3. Puppet Configuration Management
-![Puppet Agent Execution](screenshots/03-puppet-agent.png)
+![Screenshot Example](Screenshots/Screenshot%20(16169).png)
+
+
+
+
+
+![Screenshot Example](Screenshots/Screenshot%20(16170).png)
+
 
 *Shows successful Puppet Agent execution and configuration management.*
 
 ### 4. Nagios Monitoring Dashboard
-![Nagios Dashboard](screenshots/04-nagios-dashboard.png)
+![Screenshot Example](Screenshots/Screenshot%20(15748).png)
 
 *Shows both target servers and their Apache HTTP service monitoring status.*
 
 ### 5. Ansible Recovery Playbook
-![Ansible Playbook](screenshots/05-ansible-playbook.png)
+![Screenshot Example](Screenshots/Screenshot%20(16171).png)
 
 *Shows the Apache recovery playbook used to restore the service.*
 
 ### 6. Automated Recovery Demonstration
-![Automated Recovery](screenshots/06-automated-recovery.png)
+![Screenshot Example](Screenshots/Screenshot%20(16172).png)
 
 *Shows the successful execution of the automated recovery process.*
 
 ### 7. Final Service Status
-![Apache Service Status](screenshots/07-apache-recovery-status.png)
+![Screenshot Example](Screenshots/Screenshot%20(15748).png)
 
 *Shows Apache running successfully after recovery and Nagios reporting OK.*
 
